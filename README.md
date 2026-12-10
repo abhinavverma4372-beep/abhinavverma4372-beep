@@ -192,6 +192,12 @@ A few repositories covering my engineering notes, web portfolio, and daily pract
 
 <div align="center">
 
+<img src="./assets/github-snake.svg" width="100%" alt="GitHub Contribution Snake" />
+
+<sub>Contribution snake eating my live GitHub activity graph.</sub>
+
+<br /><br />
+
 <img src="https://github-readme-stats.vercel.app/api?username=abhinavverma4372-beep&show_icons=true&bg_color=141417&title_color=E5484D&text_color=C9D1D9&icon_color=E5484D&border_color=2E3038&border_radius=12" height="175" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavverma4372-beep&layout=compact&bg_color=141417&title_color=E5484D&text_color=C9D1D9&border_color=2E3038&border_radius=12" height="175" alt="Top Languages" />
 
