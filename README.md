@@ -1,131 +1,210 @@
-<p align="center">
-  <img src="./banner.svg" width="100%" alt="Banner"/>
-</p>
+<div align="center">
 
-# Hi 👋 I'm Abhinav Verma
+<img src="./assets/header.svg" width="100%" alt="Abhinav Verma | AI Engineer & Full Stack Developer" />
 
-### Full Stack Web Developer • MERN Stack Developer • JavaScript Enthusiast
+Building modern web applications, exploring AI-powered workflows, and engineering software that scales.
 
-I'm a passionate developer who enjoys building modern web applications, exploring AI-powered workflows, and continuously learning new technologies. My goal is to create software that is fast, scalable, and solves real-world problems.
+<a href="mailto:abhinavverma4372@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-B63E48?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/abhinavverma4372-beep"><img src="https://img.shields.io/badge/GitHub-abhinavverma4372--beep-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://img.shields.io/badge/Focus-AI%20%26%20MERN%20Stack-72323C?style=for-the-badge&logo=react&logoColor=white" alt="Focus: AI and MERN Stack" />
 
----
+[About](#about-me) · [Toolkit](#technical-toolkit) · [Projects](#projects) · [Activity](#github-activity)
 
-# 🚀 About Me
+</div>
 
-- 💻 Full Stack Web Developer
-- 🌱 Currently learning advanced backend development and deployment
-- 🤖 Exploring AI agents, automation, and developer productivity
-- ⚡ Love building practical projects using modern technologies
-- 🎯 Always improving my coding skills through real-world projects
+<img src="./assets/divider.svg" width="100%" alt="" />
 
----
+## About Me
 
-# 🛠 Tech Stack
+Hey, I'm **Abhinav Verma** — a **Full Stack Web Developer & AI Engineer** focused on the **MERN stack**, **JavaScript/TypeScript**, and **AI-powered workflows**. I enjoy building fast, scalable web applications and practical tools that solve real-world problems.
 
-### Languages
+Lately, most of my work revolves around **full-stack JavaScript, backend APIs, and AI agent automation**. I'm continuously sharpening my engineering fundamentals—diving deeper into **system design, authentication, Docker, and CI/CD**—while shipping real projects along the way.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### Frontend
+## Technical Toolkit
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+<div align="center">
 
-### Backend
+<table align="center">
+<tr>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="52" alt="JavaScript" /><br />
+<b>JavaScript</b><br /><sub>Core language</sub>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="52" alt="TypeScript" /><br />
+<b>TypeScript</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="52" alt="Python" /><br />
+<b>Python</b><br /><sub>AI &amp; scripting</sub>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="52" alt="C++" /><br />
+<b>C++</b><br /><sub>DSA</sub>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="52" alt="React" /><br />
+<b>React</b>
+</td>
+</tr>
+<tr>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="52" alt="Node.js" /><br />
+<b>Node.js</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.simpleicons.org/express/8b949e" width="52" alt="Express.js" /><br />
+<b>Express.js</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="52" alt="MongoDB" /><br />
+<b>MongoDB</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="52" alt="MySQL" /><br />
+<b>SQL</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="52" alt="HTML5" /><br />
+<b>HTML5</b>
+</td>
+</tr>
+<tr>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="52" alt="CSS3" /><br />
+<b>CSS3</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="52" alt="Git" /><br />
+<b>Git</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.simpleicons.org/github/8b949e" width="52" alt="GitHub" /><br />
+<b>GitHub</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="52" alt="VS Code" /><br />
+<b>VS Code</b>
+</td>
+<td align="center" width="150" height="105">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="52" alt="Postman" /><br />
+<b>Postman</b>
+</td>
+</tr>
+</table>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+</div>
 
-### Database
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+## What I'm Working On
 
-### Tools
+<table align="center">
+<tr>
+<td width="250" valign="top" align="left">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+### 🛠️ Building
 
----
+**Full Stack & MERN apps** with clean REST APIs, responsive UIs, and production-ready architecture.
 
-# 📊 GitHub Stats
+</td>
+<td width="250" valign="top" align="left">
 
-<p align="center">
+### 🌱 Learning
 
-<img src="https://github-readme-stats.vercel.app/api?username=abhinavverma4372-beep&show_icons=true&theme=radical&hide_border=true" height="180"/>
+**System Design, Docker & CI/CD**, alongside advanced React, TypeScript, and authentication flows.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavverma4372-beep&layout=compact&theme=radical&hide_border=true" height="180"/>
+</td>
+<td width="250" valign="top" align="left">
 
-</p>
+### 🤖 Exploring
 
-<p align="center">
+**AI Agents & Automation**, connecting LLM workflows with developer tools and backend services.
 
-<img src="https://streak-stats.demolab.com?user=abhinavverma4372-beep&theme=radical&hide_border=true"/>
+</td>
+</tr>
+</table>
 
-</p>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
----
+## Projects
 
-# 🎯 Current Focus
+A few repositories covering my engineering notes, web portfolio, and daily practice.
 
-- 🚀 Building Full Stack Web Applications
-- 🤖 Learning AI Agent Workflows
-- ☁️ Cloud Deployment
-- 📱 Responsive UI Development
-- ⚙️ Backend APIs
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+<a href="https://github.com/abhinavverma4372-beep/engineering-journal"><img src="./assets/project-journal.svg" width="100%" alt="Engineering Journal" /></a>
 
-# 🌱 Currently Learning
+<p>Structured notes and daily development logs covering algorithms, backend patterns, frontend architecture, and system design checklists.</p>
 
-- Advanced React
-- TypeScript
-- System Design
-- Authentication
-- Docker
-- CI/CD
+<p><sub>Markdown · Algorithms · System Design</sub></p>
 
----
+<a href="https://github.com/abhinavverma4372-beep/engineering-journal"><b>View repository →</b></a>
 
-# 🎯 Goals
+</td>
+<td width="50%" valign="top">
 
-- Build production-ready applications
-- Contribute to Open Source
-- Master Full Stack Development
-- Create AI-powered products
-- Keep learning every day
+<a href="https://github.com/abhinavverma4372-beep/my-portfolio"><img src="./assets/project-portfolio.svg" width="100%" alt="My Portfolio" /></a>
 
----
+<p>Personal portfolio repository tracking web showcase updates, milestones, and iterative improvements over time.</p>
 
-# 📌 Featured Projects
+<p><sub>Web · Portfolio · Documentation</sub></p>
 
-- 🌐 Full Stack Web Applications
-- 🤖 AI-powered Projects
-- 📱 Responsive Websites
-- ⚡ REST APIs
-- 🛠 Developer Tools
+<a href="https://github.com/abhinavverma4372-beep/my-portfolio"><b>View repository →</b></a>
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-# 📫 Connect With Me
+<a href="https://github.com/abhinavverma4372-beep/foundations-practice"><img src="./assets/project-foundations.svg" width="100%" alt="Foundations Practice" /></a>
 
-- GitHub: https://github.com/abhinavverma4372-beep
-- Email: your-email@example.com
+<p>Core programming fundamentals, Python exercises, HTML/CSS layout experiments, and Git workflow study notes.</p>
 
----
+<p><sub>Python · HTML &amp; CSS · Git</sub></p>
 
-<p align="center">
+<a href="https://github.com/abhinavverma4372-beep/foundations-practice"><b>View repository →</b></a>
 
-⭐ Thanks for visiting my profile!
+</td>
+<td width="50%" valign="top">
 
-</p>
+<a href="https://github.com/abhinavverma4372-beep/abhinavverma4372-beep"><img src="./assets/project-profile.svg" width="100%" alt="GitHub Profile README" /></a>
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,50:FF416C,100:F7971E&height=120&section=footer&text=Happy%20Coding!&fontSize=28&fontColor=ffffff"/>
-</p>
+<p>Custom dark-mode profile layout featuring a supersampled animated hero banner, SVG dividers, and reduced-motion fallbacks.</p>
+
+<p><sub>SVG · Pillow GIF · Markdown</sub></p>
+
+<a href="https://github.com/abhinavverma4372-beep/abhinavverma4372-beep"><b>View repository →</b></a>
+
+</td>
+</tr>
+</table>
+
+[See all my repositories →](https://github.com/abhinavverma4372-beep?tab=repositories)
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=abhinavverma4372-beep&show_icons=true&bg_color=141417&title_color=E5484D&text_color=C9D1D9&icon_color=E5484D&border_color=2E3038&border_radius=12" height="175" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhinavverma4372-beep&layout=compact&bg_color=141417&title_color=E5484D&text_color=C9D1D9&border_color=2E3038&border_radius=12" height="175" alt="Top Languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=abhinavverma4372-beep&background=141417&border=2E3038&stroke=2E3038&ring=E5484D&fire=E5484D&currStreakNum=F4F5F7&sideNums=F4F5F7&currStreakLabel=E5484D&sideLabels=989DA8&dates=989DA8&border_radius=12" alt="GitHub Streak" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+
+<sub>Thanks for visiting my profile. Feel free to explore the repositories or reach out at <a href="mailto:abhinavverma4372@gmail.com">abhinavverma4372@gmail.com</a>.</sub>
+
+</div>

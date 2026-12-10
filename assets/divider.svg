@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24" fill="none" role="img" aria-label="Red section divider">
+  <style>
+    .runner { animation: travel 10s linear infinite; }
+    @keyframes travel { to { stroke-dashoffset: -952; } }
+    @media (prefers-reduced-motion: reduce) { .runner { animation: none; } }
+  </style>
+  <path d="M24 12H976" stroke="#E5484D" stroke-opacity=".22" />
+  <path class="runner" d="M24 12H976" stroke="#E5484D" stroke-width="2" stroke-dasharray="90 862" />
+</svg>

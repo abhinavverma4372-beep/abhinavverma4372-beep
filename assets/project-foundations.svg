@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="170" viewBox="0 0 600 170" fill="none" role="img" aria-label="Foundations Practice project card">
+  <defs>
+    <clipPath id="c3"><rect x="1" y="1" width="598" height="168" rx="12" /></clipPath>
+  </defs>
+  <g clip-path="url(#c3)">
+    <rect x="1" y="1" width="598" height="168" rx="12" fill="#141417" />
+    <polygon points="485,0 535,0 470,170 420,170" fill="#2E1519" fill-opacity="0.7" />
+    <polygon points="545,0 572,0 507,170 480,170" fill="#E5484D" fill-opacity="0.85" />
+    <rect x="28" y="30" width="16" height="2.5" fill="#E5484D" />
+    <text x="52" y="35" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#989DA8">PYTHON · WEB · GIT</text>
+    <text x="28" y="80" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#F4F5F7">Foundations Practice</text>
+    <text x="28" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#989DA8">Core programming exercises &amp; workflow notes</text>
+    <rect x="28" y="138" width="210" height="2" fill="#2A2B32" />
+    <rect x="28" y="137.5" width="54" height="3" fill="#E5484D" />
+  </g>
+  <rect x="1" y="1" width="598" height="168" rx="12" stroke="#2E3038" stroke-width="1.5" />
+</svg>
