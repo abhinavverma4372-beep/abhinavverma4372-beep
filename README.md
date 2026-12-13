@@ -129,6 +129,24 @@ Lately, most of my work revolves around **full-stack JavaScript, backend APIs, a
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+## Featured Project
+
+<div align="center">
+
+### BizFlow — Business Management System
+
+<a href="https://abhinavverma4372-beep.github.io/bizflow/"><img src="./assets/featured-bizflow.svg" width="76%" alt="BizFlow Business Management System" /></a>
+
+<p>A modern, full-featured business management platform designed to help manage products, sales, suppliers, customers, stock levels, and reports from a centralized system.</p>
+
+<p><b>Built with:</b> React · TypeScript · Node.js · Express.js · Prisma ORM · PostgreSQL</p>
+
+<a href="https://abhinavverma4372-beep.github.io/bizflow/"><b>Live demo</b></a> · <a href="https://github.com/abhinavverma4372-beep/bizflow"><b>Source code</b></a>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## Projects
 
 A few repositories covering my engineering notes, web portfolio, and daily practice.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" fill="none" role="img" aria-label="BizFlow Business Management System Live Demo Preview">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B46C1" />
+      <stop offset="52%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="0" y="0" width="840" height="440" rx="14" />
+    </clipPath>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#020617" flood-opacity="0.45" />
+    </filter>
+  </defs>
+  <g clip-path="url(#outerClip)">
+    <rect width="840" height="440" fill="url(#bgGrad)" />
+    <g filter="url(#cardShadow)">
+      <rect x="275" y="42" width="290" height="356" rx="16" fill="#1E293B" fill-opacity="0.94" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" />
+    </g>
+    <text x="302" y="84" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">BF</text>
+    <text x="302" y="103" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#94A3B8">Welcome back · BizFlow</text>
+
+    <text x="302" y="130" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Email *</text>
+    <rect x="302" y="137" width="236" height="32" rx="6" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-width="1" />
+    <text x="312" y="157" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748B">admin@bizflow.app</text>
+
+    <text x="302" y="188" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#CBD5E1">Password *</text>
+    <rect x="302" y="195" width="236" height="32" rx="6" fill="#0F172A" fill-opacity="0.72" stroke="#334155" stroke-width="1" />
+    <text x="312" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748B">••••••••</text>
+
+    <rect x="302" y="242" width="236" height="34" rx="7" fill="#147D6F" />
+    <text x="420" y="263" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Login</text>
+
+    <line x1="302" y1="295" x2="404" y2="295" stroke="#334155" stroke-width="1" />
+    <text x="420" y="299" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#94A3B8">or</text>
+    <line x1="436" y1="295" x2="538" y2="295" stroke="#334155" stroke-width="1" />
+
+    <rect x="302" y="314" width="236" height="34" rx="7" fill="#0F172A" fill-opacity="0.55" stroke="#3B4B66" stroke-width="1" />
+    <text x="420" y="335" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#99F6E4">Try Live Demo</text>
+
+    <text x="420" y="369" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" fill="#94A3B8">No account needed. Explore with sample data.</text>
+  </g>
+</svg>
